@@ -1,0 +1,46 @@
+---
+manufacturer: Ubiquiti
+model: UniFi Protect Network Video Recorder Instant
+slug: ubiquiti-unvr-instant
+part_number: UNVR-Instant
+u_height: 0
+is_full_depth: false
+weight: 1.04
+weight_unit: kg
+comments: |
+  Compact desktop Network Video Recorder with one 3.5" drive bay and a built-in
+  six-port PoE switch for cameras (PoE budget 40 W, 15.4 W per port). One HDMI
+  port (Viewport). Wall or DIN rail mount. Reports itself as `UNVRINS`.
+
+  Dimensions: 220 x 220 x 47 mm
+  [UNVR Instant Tech Specs](https://techspecs.ui.com/unifi/cameras-nvrs/unvr-instant)
+interfaces:
+  - name: Uplink
+    type: 1000base-t
+  - name: Port 1
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+  - name: Port 2
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+  - name: Port 3
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+  - name: Port 4
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+  - name: Port 5
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+  - name: Port 6
+    type: 1000base-t
+    poe_mode: pse
+    poe_type: type1-ieee802.3af
+power-ports:
+  - name: AC Input
+    maximum_draw: 60
